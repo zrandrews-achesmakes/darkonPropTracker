@@ -176,7 +176,7 @@
       ],
       "actor": "zachary",
       "at": "2026-09-28T01:05:12Z",
-      "note": "Treated as a votable test case at Zachary’s request: two line items identified from the doc, one poll block generated per line item."
+      "note": "Treated as a votable test case at Zachary\u2019s request: two line items identified from the doc, one poll block generated per line item."
     },
     {
       "type": "status_change",
@@ -284,7 +284,7 @@
       "from": null,
       "to": null,
       "actor": "zachary",
-      "note": "Corrected during the 2026-10-30 status migration: presented_at_senate set to 2026-10-03 and notes updated — Class Symbol was a discussion item at that Senate, it had not simply never appeared."
+      "note": "Corrected during the 2026-10-30 status migration: presented_at_senate set to 2026-10-03 and notes updated \u2014 Class Symbol was a discussion item at that Senate, it had not simply never appeared."
     },
     {
       "at": "2026-10-30T13:32:10Z",
@@ -682,6 +682,13 @@
       "to": "2 designated line items; 3 poll blocks (main proposal + 1 per line item)",
       "actor": "workflow",
       "note": "Weekly review 2026-11-28 re-read the document: it now explicitly labels 'Line Item 1:' (Earthquake relic) and 'Line Item 2:' (Evasion skill change; the line item only addresses the change to the Evasion skill, Evasion's removal from Monk is in the main prop). On 2026-10-30 the document designated no line items. Summary bullets unchanged; GitHub issue #10 body updated to match. The main-proposal block is retained alongside the two line-item blocks because the document refers to 'the main prop' as a distinct votable item."
+    },
+    {
+      "at": "2026-12-05T06:03:01Z",
+      "proposal_id": "relic-props",
+      "type": "created",
+      "actor": "workflow",
+      "note": "Weekly review 2026-12-05: new proposal from #proposal-discussions (message 1577867126230884352, posted 2026-12-03 by Reddmond). Document 'Relic props!' designates three explicit line items (Peasant Fred's Noble Thrasher; Maelstrom size increase; Wand of Gartan rework) \u2014 'not one big pass or fail prop' \u2014 so 3 line-item poll blocks, no all-or-nothing block. GitHub issue #17 created and added to Project 2 at To Present. In-flight re-reads (Monk/Rogue, BOD Bylaws, Class Symbol) found no substance changes."
     }
   ]
 }
