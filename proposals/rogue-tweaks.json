@@ -1,0 +1,27 @@
+{
+ "author": "⛧ Inox ⛧",
+ "discord_post_url": "https://discord.com/channels/766364534495117383/1286801164326797385/1583208787320377344",
+ "doc_url": "https://docs.google.com/document/d/1SrYeVOiQN4tUfaMA1r3qaFXuE5bw1OKC5gBpr3pC3HA/edit?tab=t.0",
+ "easypoll_blocks": [
+  "/poll question: Rogue Tweaks by ⛧ Inox ⛧\ntext:\nAuthor: ⛧ Inox ⛧\nPost: https://discord.com/channels/766364534495117383/1286801164326797385/1583208787320377344\nDoc: <https://docs.google.com/document/d/1SrYeVOiQN4tUfaMA1r3qaFXuE5bw1OKC5gBpr3pC3HA/edit?tab=t.0>\nanswer-1: Yes\nanswer-2: No\nanswer-3: Abstain"
+ ],
+ "github_issue_url": "https://github.com/zrandrews-achesmakes/darkonPropTracker/issues/21",
+ "id": "rogue-tweaks",
+ "line_items": [],
+ "name": "Rogue Tweaks",
+ "notes": "Posted to #proposal-discussions on 2026-12-17 with no accompanying text (document title 'Rogue tweaks', heading 'Rogue Tweaks Playtest (Through 2027-06-30)'). The document names no author; Inox posted it and is recorded as author. In discussion Inox said the changes would probably go up jointly initially as a playtest. The document explicitly designates no line items, so one all-or-nothing poll block. Rationale in doc: Assassinate text predates Master Poisoner on any White weapon and was unclear; Poison Collector is unused and burdens the Land Marshal, replaced by an iconic RP trait; trap removal should carry risk and favor Rogues over a quick-cast spell; Hidden Blade is an iconic concealed-weapon option for capture/search situations, not a damage increase.",
+ "posted_at": "2026-12-17T19:46:29.494000+00:00",
+ "posted_by": "⛧ Inox ⛧",
+ "posted_by_username": "thensiur",
+ "presented_at_senate": null,
+ "status": "To Present",
+ "summary": [
+  "Playtest through 2027-06-30. Assassinate clarified: a Rogue assassinates by killing with Death Strike, a Master Poisoner melee weapon (whether death is from poison or weapon damage), or poisoned food/drink (unless the victim has Immunity to Poison); poisoned missiles can never assassinate.",
+  "Poison Collector class trait replaced with Casing the Joint: after 10 minutes' uninterrupted observation of a location, a Rogue may ask the Elder/Marshal up to three yes/no questions plausibly learnable by observation (once per location per scenario/mod unless circumstances materially change).",
+  "Find/Remove Traps: Rogues choose Careful (30 seconds roleplaying, uninterrupted = disarmed) or Hasty (one Rock, Paper, Scissors throw; win/tie disarms, lose triggers the trap). Non-Rogues (including Rangers) and Remove Trap magic must use Hasty and lose ties.",
+  "New Hidden Blade class trait: conceal one dagger-sized White (or normally concealable) weapon so a normal search does not find it; found only by a specific search for concealed weapons, revealing magic, or use. Poisons, magic items, and other objects cannot be concealed this way.",
+  "Master Poisoner and Looting language reorganized for clarity, explicitly with no mechanics changed. The document designates no line items, so this is a single all-or-nothing vote."
+ ],
+ "vote_result": [],
+ "voted_at_senate": null
+}
